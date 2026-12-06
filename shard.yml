@@ -1,0 +1,4 @@
+name: sdl3
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
