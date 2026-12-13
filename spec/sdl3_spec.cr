@@ -9,6 +9,10 @@ describe SDL3 do
       begin
         window.id.should_not eq 0_u32
         window.title = "Updated Title"
+        window.maximize
+        window.restore
+        window.minimize
+        window.restore
         lw, lh = window.size
         lw.should eq 320
         lh.should eq 200

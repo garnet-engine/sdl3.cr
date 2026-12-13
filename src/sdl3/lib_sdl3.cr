@@ -210,6 +210,9 @@ lib LibSDL3
   fun get_window_id = SDL_GetWindowID(window : Window*) : WindowID
   fun show_window = SDL_ShowWindow(window : Window*) : Bool
   fun hide_window = SDL_HideWindow(window : Window*) : Bool
+  fun maximize_window = SDL_MaximizeWindow(window : Window*) : Bool
+  fun minimize_window = SDL_MinimizeWindow(window : Window*) : Bool
+  fun restore_window = SDL_RestoreWindow(window : Window*) : Bool
   fun set_window_title = SDL_SetWindowTitle(window : Window*, title : LibC::Char*) : Bool
   fun get_window_size = SDL_GetWindowSize(window : Window*, w : Int32*, h : Int32*) : Bool
   fun get_window_size_in_pixels = SDL_GetWindowSizeInPixels(window : Window*, w : Int32*, h : Int32*) : Bool

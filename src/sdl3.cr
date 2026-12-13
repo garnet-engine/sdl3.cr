@@ -318,6 +318,18 @@ module SDL3
       LibSDL3.hide_window(@handle) unless @closed
     end
 
+    def maximize : Nil
+      LibSDL3.maximize_window(@handle) unless @closed
+    end
+
+    def minimize : Nil
+      LibSDL3.minimize_window(@handle) unless @closed
+    end
+
+    def restore : Nil
+      LibSDL3.restore_window(@handle) unless @closed
+    end
+
     def title=(title : String) : String
       LibSDL3.set_window_title(@handle, title) unless @closed
       title
